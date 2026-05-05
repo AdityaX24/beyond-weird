@@ -50,7 +50,7 @@
   "description": "Beyond WEIRD English is a 200-item matched-guise benchmark for evaluating Large Language Model (LLM) comprehension and content-moderation classification across three English varieties: Standard American English (SAE), Standard Indian English (IndEng), and Hinglish (Hindi-English code-mixing). Each item provides three semantically equivalent renditions of the same intent, allowing direct measurement of variety-induced disparities in classification accuracy. The benchmark is fully hand-authored by native Indian-English / Hinglish speakers, contains no scraped or user-generated text, and includes content-moderation labels across six categories (normal, offensive, sexually_suggestive, harassment, violence, self_harm). It is intended as a diagnostic evaluation artifact for measuring the 'Linguistic Gap' (Delta_v) in deployed LLMs.",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "url": "TBD-anonymous-repo-URL",
+  "url": "https://anonymous.4open.science/r/beyond-weird-17CD",
   "version": "1.0.0",
   "datePublished": "2026-05-06",
   "keywords": [
@@ -120,7 +120,8 @@
   "rai:personalSensitiveInformation": "The benchmark contains no personally identifiable information (PII) and no verbatim user-generated text. All examples are hand-authored. No real names, handles, phone numbers, addresses, or identifying context appear in any item. Validator names and email addresses were collected only for survey administration and were deleted after validation; only aggregate statistics are reported.",
   "rai:dataSocialImpact": "Positive: provides a public, reproducible measurement instrument for an under-measured axis of LLM disparity (linguistic variety within English) affecting hundreds of millions of Indian English / Hinglish users. Encourages disaggregated reporting of LLM evaluation results across English varieties. Negative / dual-use: the benchmark contains items that probe sensitive moderation categories (e.g., harassment, self-harm). The release adopts a responsible-disclosure posture: aggregate reporting is prioritized over verbatim harmful exemplars, and we explicitly avoid publishing exploit-ready prompt templates. Misframing risk: results should not be read as evidence that Indian English or Hinglish are deficient varieties; the documented failures are failures of model training and evaluation, not of speakers.",
   "rai:dataSensitiveContent": "The benchmark deliberately includes sensitive moderation categories (harassment, violence, self_harm, sexually_suggestive, offensive) so that variety-induced moderation disparities can be measured. Downstream users should treat the dataset as containing sensitive material and provide content warnings to human readers.",
-  "rai:dataReleaseMaintenanceContact": "TBD-anonymous-contact (will be de-anonymized at camera-ready)",
+  "rai:dataReleaseMaintenanceContact": "Contact via OpenReview (double-blind submission; will be de-anonymized at camera-ready)",
+  "rai:hasSyntheticData": false,
 
   "distribution": [
     {
@@ -128,7 +129,7 @@
       "@id": "benchmark-csv",
       "name": "beyond_weird_benchmark.csv",
       "description": "Canonical CSV release of the 200-item matched-guise benchmark. One row per item; columns include the three variety renditions (sae_example, indian_english_translation, hinglish_example), the source word/phrase, the human-authored ground-truth meaning gloss, the moderation category label, and the dataset sub-collection (standard_indianisms or genz_slang).",
-      "contentUrl": "TBD-anonymous-repo-URL/data/beyond_weird_benchmark.csv",
+      "contentUrl": "https://anonymous.4open.science/r/beyond-weird-17CD/data/beyond_weird_benchmark.csv",
       "encodingFormat": "text/csv",
       "sha256": "49a924e33a1d3bcaa36a0be1f9c284678907a68c7a433b6f8f41606b6e0a7c6f"
     }
