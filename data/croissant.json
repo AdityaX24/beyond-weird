@@ -123,6 +123,21 @@
   "rai:dataReleaseMaintenanceContact": "Contact via OpenReview (double-blind submission; will be de-anonymized at camera-ready)",
   "rai:hasSyntheticData": false,
 
+  "prov:wasDerivedFrom": [],
+
+  "prov:wasGeneratedBy": [
+    {
+      "@type": "prov:Activity",
+      "name": "Hand authoring",
+      "description": "All 200 triplets were authored from scratch by two native Indian English / Hinglish speakers (ages 22-25). For each item, an author selected a moderation category and core semantic intent, wrote the SAE variant, then composed the IndEng and Hinglish variants. No existing datasets, scraped text, or LLMs were used in authoring."
+    },
+    {
+      "@type": "prov:Activity",
+      "name": "Human validation",
+      "description": "32 adult Indian English speakers (ages 18-30, Bangalore/Mumbai/Delhi/Kolkata) validated all 200 triplets on a 1-5 Likert scale for naturalness, semantic equivalence, and label agreement. Items below 4.0/5.0 were rewritten and re-validated; ~20% required revision."
+    }
+  ],
+
   "distribution": [
     {
       "@type": "cr:FileObject",
