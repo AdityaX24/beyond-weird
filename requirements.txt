@@ -1,0 +1,14 @@
+# Reproducibility requirements for the Beyond WEIRD benchmark code.
+# Versions match those used to produce the reported results.
+anthropic==0.75.0
+click==8.3.1
+numpy==2.4.1
+ollama==0.6.1
+openai==2.15.0
+openpyxl==3.1.5
+pandas==2.3.3
+python-dotenv==1.2.1
+tqdm==4.67.1
+
+# Optional: only required if you invoke `--provider gemini`.
+# google-genai==1.57.0

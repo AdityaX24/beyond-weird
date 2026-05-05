@@ -1,0 +1,56 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.idx
+*.ilg
+*.ind
+*.nav
+*.snm
+*.vrb
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.swp
+*~
+
+# PDF (generated) — now lives in paper/
+paper/BeyondWEIRD.pdf
+
+# Keep .pdf outside paper/ ignored too (catch any root-level stray)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+
+# Pipeline outputs (large, regenerated)
+results/
+
+# Secrets / credentials
+secrets/
+*.gcp.json
+service-account*.json
+gcp-credentials*.json
+google-credentials*.json
+client_secret*.json
+*-service-account.json
+*credentials*.json
+
